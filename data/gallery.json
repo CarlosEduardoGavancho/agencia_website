@@ -1,0 +1,42 @@
+[
+  {
+    "id": "g-001",
+    "type": "image",
+    "src": "/gallery/machu-picchu-2.webp",
+    "tour": "Full Day Machu Picchu",
+    "tourId": "tour-001",
+    "size": "large"
+  },
+  {
+    "id": "g-002",
+    "type": "image",
+    "src": "/gallery/cusco-1.webp",
+    "tour": "City Tour Cusco",
+    "tourId": "tour-002",
+    "size": "small"
+  },
+  {
+    "id": "g-003",
+    "type": "video",
+    "src": "/gallery/valle-sur-1.mp4",
+    "tour": "Valle Sur",
+    "tourId": "tour-006",
+    "size": "small"
+  },
+  {
+    "id": "g-004",
+    "type": "video",
+    "src": "/gallery/maras-1.mp4",
+    "tour": "Sacred Valley VIP",
+    "tourId": "tour-004",
+    "size": "small"
+  },
+  {
+    "id": "g-005",
+    "type": "video",
+    "src": "/gallery/moray-1.mp4",
+    "tour": "Maras - Moray",
+    "tourId": "tour-005",
+    "size": "small"
+  }
+]

@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  ::selection { background-color: #894c2d; color: #f4e4ca; }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #f4e4ca; }
+  ::-webkit-scrollbar-thumb { background: #413d24; border-radius: 3px; }
+}
+
+@layer utilities {
+  .font-playfair { font-family: var(--font-playfair), serif; }
+  .font-lato { font-family: var(--font-lato), sans-serif; }
+  .hero-bg {
+    background-image: linear-gradient(to bottom, rgba(42,45,50,0.5) 0%, rgba(65,61,36,0.6) 100%),
+      url('/hero.webp');
+    background-size: cover;
+    background-position: center 30%;
+  }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+}
+
+@keyframes fadeUp { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+.animate-fade-up { animation: fadeUp 0.7s ease forwards; }
+.animate-fade-in { animation: fadeIn 0.6s ease forwards; }
+.delay-100 { animation-delay:0.1s; }
+.delay-200 { animation-delay:0.2s; }
+.delay-300 { animation-delay:0.3s; }
+.delay-400 { animation-delay:0.4s; }
+.card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(42,45,50,0.15); }
+.rdp { --rdp-accent-color: #894c2d; }
+.rdp-day_selected { background-color: #894c2d !important; color: #f4e4ca !important; }

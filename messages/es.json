@@ -1,0 +1,191 @@
+{
+  "nav": {
+    "experiences": "Programas",
+    "faq": "Preguntas",
+    "reviews": "Reseñas",
+    "contact": "Contacto",
+    "book": "Consultas"
+  },
+  "hero": {
+    "badge": "Machu Picchu · Cusco · Perú",
+    "title1": "Descubre la",
+    "title2": "Majestuosidad",
+    "title3": "de los Andes",
+    "subtitle": "Tours en Cusco, Machu Picchu, Valle Sagrado, Montaña de Colores y más. Servicio público con todo incluido.",
+    "stat1Value": "1,500+",
+    "stat1Label": "Pasajeros Felices",
+    "stat2Value": "8",
+    "stat2Label": "Programas Activos",
+    "stat3Value": "10+",
+    "stat3Label": "Años en Cusco",
+    "cta": "Empieza tu Aventura"
+  },
+  "tours": {
+    "sectionLabel": "Agencia de Viajes · Cusco, Perú",
+    "title": "Programas de Turismo",
+    "subtitle": "Servicio de transporte y todo incluido. Precios en Soles — también disponible en USD para pasajeros extranjeros.",
+    "filterLabelDifficulty": "Esfuerzo",
+    "filterLabelDuration": "Tiempo",
+    "filterAll": "Todos",
+    "filterEasy": "Ligero",
+    "filterModerate": "Moderado",
+    "filterChallenging": "Exigente",
+    "allDurations": "Todos",
+    "fullDay": "Todo el Día",
+    "halfDay": "Medio Día",
+    "sortPopular": "Más Popular",
+    "sortPriceAsc": "Precio: Menor a Mayor",
+    "sortPriceDesc": "Precio: Mayor a Menor",
+    "national": "nac.",
+    "foreign": "ext.",
+    "maxGroup": "Máx.",
+    "includes": "Incluye",
+    "bookBtn": "Reservar",
+    "difficulty": {
+      "Easy": "Ligero",
+      "Moderate": "Moderado",
+      "Challenging": "Exigente"
+    },
+    "boletoTitle": "Boleto Turístico General",
+    "boletoDesc": "No incluido en los tours. Necesario para el acceso a Tipon, Piquillacta, Saqsayhuaman, Qenqo, Pisaq, Ollantaytambo, Moray, Chinchero y más.",
+    "boletoNational": "S/ 70 Nacional",
+    "boletoForeign": "S/ 130 Extranjero",
+    "whatsappCta": "Consultar por WhatsApp · 984 005 363",
+    "perPerson": "/ persona",
+    "hiddenPriceNote": "Contáctanos para precios"
+  },
+  "booking": {
+    "title": "Reservar Tour",
+    "nameLabel": "Nombre Completo",
+    "emailLabel": "Correo Electrónico",
+    "phoneLabel": "Teléfono / WhatsApp",
+    "dateLabel": "Seleccionar Fecha",
+    "peopleLabel": "Número de Personas",
+    "messageLabel": "Notas Adicionales",
+    "submitBtn": "Enviar Solicitud de Reserva",
+    "submitting": "Enviando...",
+    "successTitle": "¡Solicitud Enviada!",
+    "successMsg": "Hemos recibido tu solicitud. Te contactaremos para darte instrucciones de pago. También puedes contactarnos directamente en:",
+    "namePlaceholder": "Tu nombre completo",
+    "emailPlaceholder": "tu@correo.com",
+    "phonePlaceholder": "+51 984 005 363",
+    "messagePlaceholder": "Solicitudes especiales, preguntas, necesidades dietéticas...",
+    "closeBtn": "Cerrar",
+    "selectPeople": "Seleccionar",
+    "people": "personas",
+    "errorRequired": "Por favor completa todos los campos requeridos.",
+    "tourLabel": "Tour"
+  },
+  "reviews": {
+    "sectionLabel": "Lo que Dicen los Viajeros",
+    "title": "Experiencias de Clientes",
+    "ratingNote": "4.9 · Más de 1,200 reseñas en Google"
+  },
+  "faq": {
+    "sectionLabel": "¿Tienes Preguntas?",
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Todo lo que necesitas saber antes de tu aventura andina. ¿No encuentras lo que buscas?",
+    "contactLink": "Contáctanos directamente.",
+    "items": [
+      {
+        "q": "¿Personalizan itinerarios para los tours?",
+        "a": "¡Absolutamente! Cada tour puede adaptarse a tu ritmo, intereses y condición física. Contáctanos para diseñar tu viaje personalizado."
+      },
+      {
+        "q": "¿Cuál es la mejor época para visitar Machu Picchu?",
+        "a": "La mejor época es durante la temporada seca (mayo–octubre). Los meses pico son junio–agosto. Recomendamos abril–mayo o septiembre–octubre para el equilibrio perfecto."
+      },
+      {
+        "q": "¿Los tours son aptos para niños?",
+        "a": "¡Sí! Ofrecemos itinerarios familiares para niños de todas las edades. Ajustamos el ritmo y las actividades para los viajeros más jóvenes."
+      },
+      {
+        "q": "¿Se permite viajar solo en los tours?",
+        "a": "Los viajeros solos son bienvenidos en todos nuestros tours grupales. También ofrecemos tours privados para una experiencia más íntima."
+      },
+      {
+        "q": "¿Qué llevar en su tour?",
+        "a": "Zapatillas o zapatos ligeros · Tomar mucho líquido · Impermeable (poncho largo) en época de lluvia (Nov–Abr) · Camisas de manga larga y pantalones largos · Repelente de insectos · Protector solar y sombrero de ala ancha · Lentes de sol · Medicina y artículos de uso personal · Mochila liviana · Cámara fotográfica · Documento original (Pasaporte/DNI) · Dinero en pequeñas denominaciones en dólares, euros o soles."
+      }
+    ]
+  },
+  "contact": {
+    "sectionLabel": "Machu Picchu Andean Trip",
+    "title": "Contáctanos",
+    "subtitle": "Agencia de Viajes y Turismo con sede en Cusco, Perú. Nuestro equipo está disponible para reservas, consultas y tours personalizados.",
+    "phone1Label": "Reservas",
+    "phone2Label": "Alternativo",
+    "emailLabel": "Correo",
+    "facebookLabel": "Facebook",
+    "locationLabel": "Ubicación",
+    "locationValue": "Cusco, Perú",
+    "whatsappBtn": "WhatsApp +51 984 005 363",
+    "emailBtn": "Enviar Email",
+    "formTitle": "Solicitar Información",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "emailField": "Correo Electrónico",
+    "phoneField": "Teléfono",
+    "travelersField": "Pasajeros",
+    "tourField": "Tour de Interés",
+    "selectTour": "Seleccionar un tour...",
+    "messageField": "Mensaje",
+    "messagePlaceholder": "Cuéntanos tus fechas, preguntas o requerimientos especiales...",
+    "submitBtn": "Enviar Mensaje",
+    "submitting": "Enviando...",
+    "successTitle": "¡Mensaje Recibido!",
+    "successMsg": "Nuestro equipo te contactará proximamente. También puedes escribirnos directamente por WhatsApp:",
+    "anotherInquiry": "Enviar otra consulta",
+    "select": "Seleccionar"
+  },
+  "footer": {
+    "description": "Agencia de Viajes y Turismo con sede en Cusco, Perú. Tours con guía oficial, transporte y servicio personalizado.",
+    "reservations": "Reservas:",
+    "programs": "Programas",
+    "info": "Información",
+    "contact": "Contacto",
+    "travelTips": "Recomendaciones de Viaje",
+    "travelTipsDesc": "Zapatillas cómodas · Mantenerse hidratado · Ropa abrigadora · Protector solar y sombrero · Documento de identidad original · Dinero en soles, dólares o euros · Impermeable Nov–Abr.",
+    "copyright": "Machu Picchu Andean Trip — Agencia de Viajes y Turismo · Cusco, Perú",
+    "infoLinks": ["Recomendaciones de Viaje", "Boleto Turístico", "Aclimatización en Cusco", "¿Qué llevar?", "Preguntas Frecuentes"],
+    "programLinks": ["Full Day Machu Picchu", "City Tour Cusco", "Valle Sagrado", "Valle Sagrado VIP", "Maras Moray", "Valle Sur", "Montaña de Colores", "Laguna de Humantay"]
+  },
+  "payments": {
+    "title": "Métodos de Pago",
+    "subtitle": "Pago seguro a través de nuestros canales oficiales",
+    "instructions": "Todos los pagos se realizan directamente con la agencia. Aceptamos transferencias bancarias, Yape, Plin y efectivo. Te contactaremos con los detalles exactos después de tu solicitud de reserva."
+  },
+  "email": {
+    "bookingSubject": "Solicitud de Reserva — {tour}",
+    "bookingTitle": "Solicitud de Reserva Recibida",
+    "bookingGreeting": "¡Gracias por elegir Machu Picchu Andean Trip!",
+    "bookingDetails": "Hemos recibido tu solicitud de reserva con los siguientes detalles:",
+    "bookingTourLabel": "Tour:",
+    "bookingDateLabel": "Fecha:",
+    "bookingPeopleLabel": "Personas:",
+    "bookingPaymentTitle": "Instrucciones de Pago",
+    "bookingPaymentText": "El pago se realiza directamente con nuestra agencia. Por favor contáctanos vía:",
+    "bookingClosing": "¡Esperamos guiarte por las maravillas de los Andes!"
+  },
+  "about": {
+    "sectionLabel": "Quiénes Somos",
+    "title": "Agencia de Viajes y Turismo",
+    "description": "Somos una agencia de servicios turisticos en Cusco que brinda las mejores experiencias en Machu Picchu, Valle Sagrado, Montaña de Colores y más. Somos un equipo apasionado por nuestra tierra, comprometidos a ofrecer experiencias seguras, auténticas y personalizadas para cada tipo de viajero.",
+    "value1Title": "Experiencia en Cusco",
+    "value1Desc": "Conocemos cada camino, pueblo y mirador de los Andes.",
+    "value2Title": "Guías Oficiales",
+    "value2Desc": "Todos nuestros guías están certificados por el Ministerio de Turismo del Perú con años de experiencia.",
+    "value3Title": "Grupos Personalizados",
+    "value3Desc": "El tamaño de los grupos puede ser personalizado para garantizar una mayor atención y una mejor experiencia.",
+    "value4Title": "Viaje Seguro",
+    "value4Desc": "Tu seguridad es nuestra prioridad. Todos los tours incluyen protocolos de emergencia y equipo de primeros auxilios.",
+    "cta": "Reserva con nosotros"
+  },
+  "gallery": {
+    "sectionLabel": "Experiencias Reales",
+    "title": "Momentos Capturados",
+    "subtitle": "Fotos y videos de nuestros viajeros. Cada imagen es una historia real.",
+    "bookTour": "Reservar este tour",
+    "viewAll": "Contáctanos para más"
+  }
+}

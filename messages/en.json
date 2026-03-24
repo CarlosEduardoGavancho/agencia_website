@@ -1,0 +1,191 @@
+{
+  "nav": {
+    "experiences": "Programs",
+    "faq": "FAQ",
+    "reviews": "Reviews",
+    "contact": "Contact",
+    "book": "Book Now"
+  },
+  "hero": {
+    "badge": "Machu Picchu · Cusco · Peru",
+    "title1": "Discover the",
+    "title2": "Majesty",
+    "title3": "of the Andes",
+    "subtitle": "Tours in Cusco, Machu Picchu, Sacred Valley, Rainbow Mountain and more. Public service with everything included.",
+    "stat1Value": "1,500+",
+    "stat1Label": "Happy Travelers",
+    "stat2Value": "8",
+    "stat2Label": "Active Programs",
+    "stat3Value": "10+",
+    "stat3Label": "Years in Cusco",
+    "cta": "Start your Adventure"
+  },
+  "tours": {
+    "sectionLabel": "Travel Agency · Cusco, Peru",
+    "title": "Tourism Programs",
+    "subtitle": "Public service with transport and everything included. Prices in Soles — also available in USD for foreign passengers.",
+    "filterLabelDifficulty": "Exertion",
+    "filterLabelDuration": "Duration",
+    "filterAll": "All",
+    "filterEasy": "Easy",
+    "filterModerate": "Moderate",
+    "filterChallenging": "Challenging",
+    "allDurations": "All",
+    "fullDay": "Full Day",
+    "halfDay": "Half Day",
+    "sortPopular": "Most Popular",
+    "sortPriceAsc": "Price: Low to High",
+    "sortPriceDesc": "Price: High to Low",
+    "national": "nat.",
+    "foreign": "for.",
+    "maxGroup": "Max",
+    "includes": "Includes",
+    "bookBtn": "Book",
+    "difficulty": {
+      "Easy": "Easy",
+      "Moderate": "Moderate",
+      "Challenging": "Challenging"
+    },
+    "boletoTitle": "General Tourist Pass",
+    "boletoDesc": "Not included in tours. Gives access to Tipón, Piquillacta, Sacsayhuamán, Qenqo, Pisac, Ollantaytambo, Moray, Chinchero and more.",
+    "boletoNational": "S/ 70 National",
+    "boletoForeign": "S/ 130 Foreign",
+    "whatsappCta": "WhatsApp Inquiry · 984 005 363",
+    "perPerson": "/ person",
+    "hiddenPriceNote": "Contact us for prices"
+  },
+  "booking": {
+    "title": "Book Tour",
+    "nameLabel": "Full Name",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone / WhatsApp",
+    "dateLabel": "Select Date",
+    "peopleLabel": "Number of People",
+    "messageLabel": "Additional Notes",
+    "submitBtn": "Send Booking Request",
+    "submitting": "Sending...",
+    "successTitle": "Request Sent!",
+    "successMsg": "We have received your request. We will contact you to provide payment instructions. You can also reach us directly at:",
+    "namePlaceholder": "Your full name",
+    "emailPlaceholder": "your@email.com",
+    "phonePlaceholder": "+1 555 0100",
+    "messagePlaceholder": "Special requests, questions, dietary needs...",
+    "closeBtn": "Close",
+    "selectPeople": "Select",
+    "people": "people",
+    "errorRequired": "Please fill in all required fields.",
+    "tourLabel": "Tour"
+  },
+  "reviews": {
+    "sectionLabel": "What Travelers Say",
+    "title": "Customer Experiences",
+    "ratingNote": "4.9 · Over 1,200 reviews on Google"
+  },
+  "faq": {
+    "sectionLabel": "Got Questions?",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know before your Andean adventure. Can't find what you're looking for?",
+    "contactLink": "Contact us directly.",
+    "items": [
+      {
+        "q": "Do you customize itineraries for tours?",
+        "a": "Absolutely! Every tour can be tailored to your pace, interests, and physical condition. Contact us to start designing your custom journey."
+      },
+      {
+        "q": "What is the best time to visit Machu Picchu?",
+        "a": "The best time is during the dry season (May–October). Peak months are June–August. We recommend April–May or September–October for the perfect balance."
+      },
+      {
+        "q": "Are your tours child-friendly?",
+        "a": "Yes! We offer family-friendly itineraries for children of all ages. We adjust pace and activities for younger travelers."
+      },
+      {
+        "q": "Is solo travel permitted on tours?",
+        "a": "Solo travelers are warmly welcomed on all group tours. We also offer private tours for a more intimate experience."
+      },
+      {
+        "q": "What to bring on your tour?",
+        "a": "Light sneakers or walking shoes · Drink plenty of water · Raincoat (long poncho) during rainy season (Nov–Apr) · Long-sleeve shirts and long pants · Insect repellent · Sunscreen and wide-brim hat · Sunglasses · Personal medicine · Small backpack · Camera · Original ID (Passport/DNI) · Small bills in USD, Euros or Soles."
+      }
+    ]
+  },
+  "contact": {
+    "sectionLabel": "Machu Picchu Andean Trip",
+    "title": "Contact Us",
+    "subtitle": "Travel and Tourism Agency based in Cusco, Peru. Our team is available for bookings, inquiries and custom tours.",
+    "phone1Label": "Reservations",
+    "phone2Label": "Alternative",
+    "emailLabel": "Email",
+    "facebookLabel": "Facebook",
+    "locationLabel": "Location",
+    "locationValue": "Cusco, Peru",
+    "whatsappBtn": "WhatsApp · 984 005 363",
+    "emailBtn": "Send Email",
+    "formTitle": "Send an Inquiry",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "emailField": "Email",
+    "phoneField": "Phone",
+    "travelersField": "Travelers",
+    "tourField": "Tour of Interest",
+    "selectTour": "Select a tour...",
+    "messageField": "Message",
+    "messagePlaceholder": "Tell us your dates, questions or special requests...",
+    "submitBtn": "Send Message",
+    "submitting": "Sending...",
+    "successTitle": "Message Received!",
+    "successMsg": "Our team will reach out soon. You can also write to us directly on WhatsApp:",
+    "anotherInquiry": "Send another inquiry",
+    "select": "Select"
+  },
+  "footer": {
+    "description": "Travel and Tourism Agency based in Cusco, Peru. Tours with official guide, transport and personalized service.",
+    "reservations": "Reservations:",
+    "programs": "Programs",
+    "info": "Information",
+    "contact": "Contact",
+    "travelTips": "Travel Recommendations",
+    "travelTipsDesc": "Comfortable sneakers · Stay hydrated · Warm clothing · Sunscreen and hat · Original ID (Passport/DNI) · Money in Soles, USD or Euros · Rain gear Nov–Apr.",
+    "copyright": "Machu Picchu Andean Trip — Travel & Tourism Agency · Cusco, Peru",
+    "infoLinks": ["Travel Recommendations", "Tourist Pass", "Acclimatization in Cusco", "What to Pack", "FAQ"],
+    "programLinks": ["Full Day Machu Picchu", "City Tour Cusco", "Sacred Valley", "Sacred Valley VIP", "Maras & Moray", "South Valley", "Rainbow Mountain", "Humantay Lake"]
+  },
+  "payments": {
+    "title": "Payment Methods",
+    "subtitle": "Secure payment through our official channels",
+    "instructions": "All payments are made directly with the agency. We accept bank transfers, Yape, Plin and cash. We will contact you with the exact details after your booking request."
+  },
+  "email": {
+    "bookingSubject": "Booking Request — {tour}",
+    "bookingTitle": "Booking Request Received",
+    "bookingGreeting": "Thank you for choosing Machu Picchu Andean Trip!",
+    "bookingDetails": "We have received your booking request with the following details:",
+    "bookingTourLabel": "Tour:",
+    "bookingDateLabel": "Date:",
+    "bookingPeopleLabel": "People:",
+    "bookingPaymentTitle": "Payment Instructions",
+    "bookingPaymentText": "Payment is made directly with our agency. Please contact us via:",
+    "bookingClosing": "We look forward to guiding you through the wonders of the Andes!"
+  },
+  "about": {
+    "sectionLabel": "Who We Are",
+    "title": "Travel and Tourism Agency",
+    "description": "We are a tourism services agency in Cusco that offers the best experiences in Machu Picchu, the Sacred Valley, Rainbow Mountain, and more. We are a team passionate about our land, committed to offering safe, authentic, and personalized experiences for every type of traveler.",
+    "value1Title": "Experience in Cusco",
+    "value1Desc": "We know every trail, village and viewpoint of the Andes.",
+    "value2Title": "Official Guides",
+    "value2Desc": "All our guides are certified by the Ministry of Tourism of Peru with years of experience.",
+    "value3Title": "Personalized Groups",
+    "value3Desc": "The size of the groups can be customized to ensure greater attention and a better experience.",
+    "value4Title": "Safe Travel",
+    "value4Desc": "Your safety is our priority. All tours include emergency protocols and first aid equipment.",
+    "cta": "Book with us"
+  },
+  "gallery": {
+    "sectionLabel": "Real Experiences",
+    "title": "Captured Moments",
+    "subtitle": "Photos and videos from our travelers. Every image is a real story.",
+    "bookTour": "Book this tour",
+    "viewAll": "Contact us for more"
+  }
+}
